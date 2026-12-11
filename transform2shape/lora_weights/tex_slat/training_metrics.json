@@ -1,0 +1,71 @@
+{
+  "stage": "tex_slat",
+  "trainable_params": 18677760,
+  "total_params": 1310980640,
+  "train_objects": 175,
+  "val_objects": 22,
+  "val_baseline": 0.538411,
+  "best_val_mse": 0.536298,
+  "val_improvement_pct": 0.392,
+  "stopped_early": false,
+  "peak_vram_gb": 4.286,
+  "duration_s": 2670.47,
+  "best_adapter_dir": "G:\\vishal k\\transform2shape\\lora_weights\\tex_slat\\best",
+  "history": [
+    {
+      "epoch": 0,
+      "opt_step": 0,
+      "train_mse": null,
+      "val_mse": 0.5384109340269457,
+      "lr": 5e-05
+    },
+    {
+      "epoch": 1,
+      "opt_step": 22,
+      "train_mse": 0.540539,
+      "val_mse": 0.53812,
+      "lr": 4.9703596757184346e-05,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "opt_step": 44,
+      "train_mse": 0.55767,
+      "val_mse": 0.537213,
+      "lr": 4.3834898568270444e-05,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "opt_step": 66,
+      "train_mse": 0.5366,
+      "val_mse": 0.536564,
+      "lr": 3.233683490474805e-05,
+      "is_best": true
+    },
+    {
+      "epoch": 4,
+      "opt_step": 88,
+      "train_mse": 0.554317,
+      "val_mse": 0.536448,
+      "lr": 1.9171891504851925e-05,
+      "is_best": true
+    },
+    {
+      "epoch": 5,
+      "opt_step": 110,
+      "train_mse": 0.510464,
+      "val_mse": 0.536348,
+      "lr": 8.876997541469965e-06,
+      "is_best": true
+    },
+    {
+      "epoch": 6,
+      "opt_step": 132,
+      "train_mse": 0.541991,
+      "val_mse": 0.536298,
+      "lr": 5e-06,
+      "is_best": true
+    }
+  ]
+}

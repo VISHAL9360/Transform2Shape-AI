@@ -1,0 +1,18 @@
+@echo off
+call "G:\t2s_env\vs2022_buildtools\VC\Auxiliary\Build\vcvars64.bat" >nul
+set "HF_HOME=G:\t2s_env\cache\huggingface"
+set "HF_HUB_DISABLE_XET=1"
+set "HF_HUB_DISABLE_SYMLINKS_WARNING=1"
+set "TORCH_HOME=G:\t2s_env\cache\torch"
+set "TRITON_CACHE_DIR=G:\t2s_env\cache\triton"
+set "PIP_CACHE_DIR=G:\t2s_env\cache\pip"
+set "TEMP=G:\t2s_env\tmp"
+set "TMP=G:\t2s_env\tmp"
+set "CUDA_HOME=G:\t2s_env\miniforge3\envs\trellis2"
+set "CUDA_PATH=G:\t2s_env\miniforge3\envs\trellis2"
+set "ATTN_BACKEND=xformers"
+set "SPARSE_ATTN_BACKEND=xformers"
+set "PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True"
+set "OPENCV_IO_ENABLE_OPENEXR=1"
+set "PYTHONPATH=G:\t2s_env\vendor\TRELLIS.2"
+set "PATH=G:\t2s_env\miniforge3\envs\trellis2;G:\t2s_env\miniforge3\envs\trellis2\Scripts;G:\t2s_env\miniforge3\envs\trellis2\Library\bin;G:\t2s_env\miniforge3\envs\trellis2\bin;%PATH%"

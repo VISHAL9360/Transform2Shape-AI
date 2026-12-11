@@ -1,0 +1,14 @@
+{
+  "rank": 16,
+  "alpha": 32.0,
+  "dropout": 0.05,
+  "num_adapters": 210,
+  "meta": {
+    "stage": "shape_slat",
+    "epoch": 5,
+    "opt_step": 110,
+    "train_mse": 0.3651883069532258,
+    "val_mse": 0.3010804623111405,
+    "val_baseline": 0.3157730150798505
+  }
+}

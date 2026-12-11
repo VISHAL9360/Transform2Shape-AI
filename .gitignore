@@ -1,0 +1,17 @@
+# Python & cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Generated 3D outputs, previews, and runtime IPC/uploads
+*.glb
+outputs/
+benchmark_outputs/
+lora_eval_outputs/
+_worker_ipc/
+_uploads/
+*.tmp
+
+# Large LoRA binary weights (>50MB each; keep training_metrics.json & adapter_config.json)
+*.safetensors

@@ -1,0 +1,11 @@
+[
+  {
+    "stage": "tex_slat",
+    "micro_check": "PASS",
+    "mean_loss": 0.6039727687835693,
+    "peak_vram_gb": 13.831,
+    "nonzero_grads": 420,
+    "blk0_grad": true,
+    "blk_last_grad": true
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "stage": "ss_flow",
+  "trainable_params": 18677760,
+  "total_params": 1310857736,
+  "train_objects": 175,
+  "val_objects": 22,
+  "val_baseline": 0.088694,
+  "best_val_mse": 0.088346,
+  "val_improvement_pct": 0.392,
+  "stopped_early": false,
+  "peak_vram_gb": 3.913,
+  "duration_s": 3508.33,
+  "best_adapter_dir": "G:\\vishal k\\transform2shape\\lora_weights\\ss_flow\\best",
+  "history": [
+    {
+      "epoch": 0,
+      "opt_step": 0,
+      "train_mse": null,
+      "val_mse": 0.0886939701687714,
+      "lr": 3e-05
+    },
+    {
+      "epoch": 1,
+      "opt_step": 22,
+      "train_mse": 0.092355,
+      "val_mse": 0.088645,
+      "lr": 2.9430533876537825e-05,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "opt_step": 44,
+      "train_mse": 0.103071,
+      "val_mse": 0.088517,
+      "lr": 2.3748422344261283e-05,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "opt_step": 66,
+      "train_mse": 0.095574,
+      "val_mse": 0.088421,
+      "lr": 1.4539414288185884e-05,
+      "is_best": true
+    },
+    {
+      "epoch": 4,
+      "opt_step": 88,
+      "train_mse": 0.095547,
+      "val_mse": 0.088385,
+      "lr": 6.284376986461114e-06,
+      "is_best": true
+    },
+    {
+      "epoch": 5,
+      "opt_step": 110,
+      "train_mse": 0.096972,
+      "val_mse": 0.088346,
+      "lr": 3e-06,
+      "is_best": true
+    }
+  ]
+}
